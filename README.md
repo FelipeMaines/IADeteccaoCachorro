@@ -1,0 +1,1 @@
+Em https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.md baixe o modelo SSD MobileNet v2 320x320, extraia para uma pasta chamada modelo_ia da raiz do projeto
